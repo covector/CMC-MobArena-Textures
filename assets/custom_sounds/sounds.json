@@ -139,9 +139,19 @@
 			"bossmusic/mus_witherskeleton"
 		 ]
 	},
+   "mus_fatpig":{
+		 "sounds": [
+			"bossmusic/mus_fatpig"
+		 ]
+	},
    "mus_witherskeleton2":{
 		 "sounds": [
 			"bossmusic/mus_witherskeleton2"
+		 ]
+    },
+   "mus_ancientguardian":{
+		 "sounds": [
+			"bossmusic/mus_ancientguardian"
 		 ]
     }
 }
