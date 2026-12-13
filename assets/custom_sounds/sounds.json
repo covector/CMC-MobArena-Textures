@@ -88,5 +88,60 @@
 		 "sounds": [
 			"helicopter/bomb"
 		 ]
+    },
+   "mus_drowned":{
+		 "sounds": [
+			"bossmusic/mus_drowned"
+		 ]
+    },
+   "mus_enderdragon":{
+		 "sounds": [
+			"bossmusic/mus_enderdragon"
+		 ]
+	},
+   "mus_herobrine1":{
+		 "sounds": [
+			"bossmusic/mus_herobrine1"
+		 ]
+    },
+   "mus_herobrine2":{
+		 "sounds": [
+			"bossmusic/mus_herobrine2"
+		 ]
+    },
+   "mus_herobrine3":{
+		 "sounds": [
+			"bossmusic/mus_herobrine3"
+		 ]
+	},
+   "mus_mutantzombie":{
+		 "sounds": [
+			"bossmusic/mus_mutantzombie"
+		 ]
+    },
+   "mus_tankheli":{
+		 "sounds": [
+			"bossmusic/mus_tankheli"
+		 ]
+	},
+   "mus_warden":{
+		 "sounds": [
+			"bossmusic/mus_warden"
+		 ]
+	},
+   "mus_witch":{
+		 "sounds": [
+			"bossmusic/mus_witch"
+		 ]
+	},
+   "mus_witherskeleton":{
+		 "sounds": [
+			"bossmusic/mus_witherskeleton"
+		 ]
+	},
+   "mus_witherskeleton2":{
+		 "sounds": [
+			"bossmusic/mus_witherskeleton2"
+		 ]
     }
 }
