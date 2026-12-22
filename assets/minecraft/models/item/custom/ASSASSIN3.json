@@ -348,13 +348,11 @@
 	],
 	"display": {
 		"thirdperson_righthand": {
-			"rotation": [180, 0, 0],
-			"translation": [0, -7.5, 1],
+			"translation": [0, 3.5, 1],
 			"scale": [1.2, 1.2, 1.2]
 		},
 		"thirdperson_lefthand": {
-			"rotation": [-180, 0, 0],
-			"translation": [0, -7.5, 1],
+			"translation": [0, 3.5, 1],
 			"scale": [1.2, 1.2, 1.2]
 		},
 		"firstperson_righthand": {
