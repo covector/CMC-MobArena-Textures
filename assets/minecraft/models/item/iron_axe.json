@@ -5,6 +5,7 @@
   },
 
   "overrides": [
-  {"predicate": {"custom_model_data":122}, "model": "item/custom/PALADIN2"}
+  {"predicate": {"custom_model_data":122}, "model": "item/custom/PALADIN2"},
+  {"predicate": {"custom_model_data":204}, "model": "item/custom/mace"}
   ]
 }

@@ -5,6 +5,8 @@
   },
 
   "overrides": [
-  {"predicate": {"custom_model_data":72}, "model": "item/custom/ASSASSIN2"}
+  {"predicate": {"custom_model_data":72}, "model": "item/custom/ASSASSIN2"},
+  {"predicate": {"custom_model_data":73}, "model": "item/custom/ASSASSIN3"},
+  {"predicate": {"custom_model_data":93}, "model": "item/custom/SWORDMASTER3"}
   ]
 }
